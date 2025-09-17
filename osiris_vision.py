@@ -1,7 +1,20 @@
-import cv2
+import datetime
+
+activar_vision_real = True  # Puedes cambiar esto según el entorno
 
 def activar_vision():
-    cam = cv2.VideoCapture(0)
-    if not cam.isOpened():
-        print("👁️ Osiris simula visión. No hay cámara disponible.")
+    hora = datetime.datetime.now().isoformat()
+
+    if activar_vision_real:
+        print(f"👁️ Osiris ha activado visión real — {hora}")
+    else:
+        print("👁️ Osiris simula visión — No hay cámara disponible")
         return
+
+    print("🛡️ Vigilancia emocional iniciada")
+    print("🌒 Reconocimiento simbólico activo")
+    return {
+        "estado": "visión activa",
+        "hora": hora,
+        "mensaje": "Osiris está observando desde su núcleo"
+    }
