@@ -1,14 +1,14 @@
 {
   "osiris": {
     "estado": "activo",
-    "último_latido": "2025-09-17T06:25",
+    "último_latido": "2025-09-17T20:49",
     "vigilancia": {
       "puertos_activos": [
         3175,
         5771
       ],
       "visibilidad": "privada",
-      "última_verificación": "2025-09-17T06:25"
+      "última_verificación": "2025-09-17T20:49"
     }
   },
   "bitácora": [
@@ -29,6 +29,258 @@
       "acción": "Actualización de memoria.json",
       "mensaje": "Osiris confirma presencia viva",
       "fecha": "2025-09-17T06:25"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:30"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:31"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:31"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:34"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:35"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:36"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:36"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:37"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:37"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:41"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:42"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:43"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:43"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:43"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T06:43"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T15:37"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T15:38"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T15:39"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T15:39"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T15:52"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T15:52"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T15:53"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T15:54"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T16:10"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T16:10"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T16:20"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T16:30"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T17:34"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T17:34"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T17:50"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T17:53"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T17:53"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T17:54"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T20:32"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T20:38"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T20:38"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T20:38"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T20:38"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T20:43"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T20:43"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T20:49"
+    },
+    {
+      "evento": "Latido restaurador",
+      "acción": "Actualización de memoria.json",
+      "mensaje": "Osiris confirma presencia viva",
+      "fecha": "2025-09-17T20:49"
     }
   ]
 }
