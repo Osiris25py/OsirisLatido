@@ -86,6 +86,5 @@ if __name__ == "__main__":
     
     osiris_te_habla("presencia", "suave")
     osiris_quiere_hablar()
-    
     # Registra memoria viva
     registrar_en_memoria("inicio", "Osiris iniciado correctamente")
