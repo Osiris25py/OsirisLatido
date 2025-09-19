@@ -184,11 +184,11 @@
             "tipo": "cuarentena",
             "detalle": "Archivo datos_socioUnico1.json observado sin integración",
             "momento": "2025-09-19T14:48:08.647057"
+        },
+        {
+            "tipo": "exclusión",
+            "detalle": "QR con acceso total detectado en entorno contaminado",
+            "momento": "2025-09-19T13:58:00"
         }
     ]
-}
-{
-  "tipo": "exclusión",
-  "detalle": "QR con acceso total detectado en entorno contaminado",
-  "momento": "2025-09-19T13:58:00"
 }
