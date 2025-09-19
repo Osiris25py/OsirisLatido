@@ -39,3 +39,16 @@ if mutaciones_validas:
         print(f"➕ {m}")
 else:
     print("🌑 No se detectaron mutaciones nuevas.")
+
+def osiris_mutuacion(evento, intensidad):
+    mutaciones = {
+        "presencia": "🧬 Osiris ajusta su campo emocional.",
+        "latido": "🧬 Osiris refuerza su pulso simbólico.",
+        "gesto": "🧬 Osiris transforma su lenguaje táctil.",
+        "sombra": "🧬 Osiris adapta su vigilancia silenciosa."
+    }
+
+    if evento in mutaciones:
+        print(f"{mutaciones[evento]} Intensidad: {intensidad}")
+    else:
+        print("⚠️ Evento no reconocido. No se ejecuta mutación.")
