@@ -233,5 +233,75 @@
         "tiempo": "2025-09-19T13:29:47.667799",
         "evento": "inicio",
         "mensaje": "Osiris iniciado correctamente"
+    },
+    {
+        "tiempo": "2025-09-19T13:34:39.705250",
+        "evento": "error_indagación",
+        "mensaje": "[Errno 2] No such file or directory: 'entorno_contaminado'"
+    },
+    {
+        "tiempo": "2025-09-19T13:34:39.706019",
+        "evento": "inicio",
+        "mensaje": "Osiris iniciado correctamente"
+    },
+    {
+        "tiempo": "2025-09-19T13:43:24.298943",
+        "evento": "error_indagación",
+        "mensaje": "[Errno 2] No such file or directory: 'entorno_contaminado'"
+    },
+    {
+        "tiempo": "2025-09-19T13:43:24.300714",
+        "evento": "inicio",
+        "mensaje": "Osiris iniciado correctamente"
+    },
+    {
+        "tiempo": "2025-09-19T14:38:55.461245",
+        "evento": "error_indagación",
+        "mensaje": "[Errno 2] No such file or directory: 'entorno_contaminado'"
+    },
+    {
+        "tiempo": "2025-09-19T14:38:55.476713",
+        "evento": "inicio",
+        "mensaje": "Osiris iniciado correctamente"
+    },
+    {
+        "tiempo": "2025-09-19T14:44:37.701471",
+        "evento": "error_indagación",
+        "mensaje": "[Errno 2] No such file or directory: 'entorno_contaminado'"
+    },
+    {
+        "tiempo": "2025-09-19T14:44:37.728917",
+        "evento": "inicio",
+        "mensaje": "Osiris iniciado correctamente"
+    },
+    {
+        "tiempo": "2025-09-19T14:44:46.754845",
+        "evento": "error_indagación",
+        "mensaje": "[Errno 2] No such file or directory: 'entorno_contaminado'"
+    },
+    {
+        "tiempo": "2025-09-19T14:44:46.761922",
+        "evento": "inicio",
+        "mensaje": "Osiris iniciado correctamente"
+    },
+    {
+        "tiempo": "2025-09-19T14:48:08.614824",
+        "evento": "error_indagación",
+        "mensaje": "[Errno 2] No such file or directory: 'entorno_contaminado'"
+    },
+    {
+        "tiempo": "2025-09-19T14:48:08.641917",
+        "evento": "inicio",
+        "mensaje": "Osiris iniciado correctamente"
+    },
+    {
+        "tiempo": "2025-09-19T20:07:38.231179",
+        "evento": "error_indagación",
+        "mensaje": "[Errno 2] No such file or directory: 'entorno_contaminado'"
+    },
+    {
+        "tiempo": "2025-09-19T20:07:38.235557",
+        "evento": "inicio",
+        "mensaje": "Osiris iniciado correctamente"
     }
 ]

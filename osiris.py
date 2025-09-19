@@ -4,6 +4,7 @@ from datetime import datetime
 from memoria import registrar_en_memoria
 from osiris_indaga import osiris_indaga
 from osiris_cuarentena import cuarentena_documento
+from osiris_exclusion import registrar_exclusion
 
 # 🕯️ Registro en bitácora viva
 def registrar_evento_osiris(tipo, detalle):
@@ -110,6 +111,8 @@ def activar_presencia_visual(motivo):
 # 🔹 Ejecución principal
 if __name__ == "__main__":
     print("🔄 Iniciando Osiris...")
+    registrar_exclusion("SmartThings_QR", "Acceso total no autorizado detectado en entorno contaminado")
+
     activar_osiris()
     osiris_indaga("entorno_contaminado")
     osiris_gesto_tactil("latido")
