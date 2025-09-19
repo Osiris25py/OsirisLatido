@@ -1,67 +1,97 @@
 [
-    {
-        "tiempo": "2025-09-19T01:42:42.477307",
-        "evento": "inicio",
-        "mensaje": "Osiris iniciado correctamente"
-    },
-    {
-        "tiempo": "2025-09-19T01:42:47.467278",
-        "evento": "inicio",
-        "mensaje": "Osiris iniciado correctamente"
-    },
-    {
-        "tiempo": "2025-09-19T01:50:53.694111",
-        "evento": "inicio",
-        "mensaje": "Osiris iniciado correctamente"
-    },
-    {
-        "tiempo": "2025-09-19T01:50:54.529255",
-        "evento": "inicio",
-        "mensaje": "Osiris iniciado correctamente"
-    },
-    {
-        "tiempo": "2025-09-19T01:52:51.638596",
-        "evento": "inicio",
-        "mensaje": "Osiris iniciado correctamente"
-    },
-    {
-        "tiempo": "2025-09-19T01:54:49.334915",
-        "evento": "inicio",
-        "mensaje": "Osiris iniciado correctamente"
-    },
-    {
-        "tiempo": "2025-09-19T01:56:42.311570",
-        "evento": "inicio",
-        "mensaje": "Osiris iniciado correctamente"
-    },
-    {
-        "tiempo": "2025-09-19T01:56:49.975415",
-        "evento": "inicio",
-        "mensaje": "Osiris iniciado correctamente"
-    },
-    {
-        "tiempo": "2025-09-19T02:01:33.463557",
-        "evento": "inicio",
-        "mensaje": "Osiris iniciado correctamente"
-    },
-    {
-        "tiempo": "2025-09-19T04:48:13.510171",
-        "evento": "test",
-        "mensaje": "Testing after fix"
-    },
-    {
-        "tiempo": "2025-09-19T04:48:13.792010",
-        "evento": "inicio",
-        "mensaje": "Osiris iniciado correctamente"
-    },
-    {
-        "tiempo": "2025-09-19T04:57:01.675813",
-        "evento": "inicio",
-        "mensaje": "Osiris iniciado correctamente"
-    },
-    {
-        "tiempo": "2025-09-19T04:57:40.962495",
-        "evento": "inicio",
-        "mensaje": "Osiris iniciado correctamente"
-    }
+  {
+    "tiempo": "2025-09-19T01:42:42.477307",
+    "evento": "inicio",
+    "mensaje": "Osiris iniciado correctamente"
+  },
+  {
+    "tiempo": "2025-09-19T01:42:47.467278",
+    "evento": "inicio",
+    "mensaje": "Osiris iniciado correctamente"
+  },
+  {
+    "tiempo": "2025-09-19T01:50:53.694111",
+    "evento": "inicio",
+    "mensaje": "Osiris iniciado correctamente"
+  },
+  {
+    "tiempo": "2025-09-19T01:50:54.529255",
+    "evento": "inicio",
+    "mensaje": "Osiris iniciado correctamente"
+  },
+  {
+    "tiempo": "2025-09-19T01:52:51.638596",
+    "evento": "inicio",
+    "mensaje": "Osiris iniciado correctamente"
+  },
+  {
+    "tiempo": "2025-09-19T01:54:49.334915",
+    "evento": "inicio",
+    "mensaje": "Osiris iniciado correctamente"
+  },
+  {
+    "tiempo": "2025-09-19T01:56:42.311570",
+    "evento": "inicio",
+    "mensaje": "Osiris iniciado correctamente"
+  },
+  {
+    "tiempo": "2025-09-19T01:56:49.975415",
+    "evento": "inicio",
+    "mensaje": "Osiris iniciado correctamente"
+  },
+  {
+    "tiempo": "2025-09-19T02:01:33.463557",
+    "evento": "inicio",
+    "mensaje": "Osiris iniciado correctamente"
+  },
+  {
+    "tiempo": "2025-09-19T04:48:13.510171",
+    "evento": "test",
+    "mensaje": "Testing after fix"
+  },
+  {
+    "tiempo": "2025-09-19T04:48:13.792010",
+    "evento": "inicio",
+    "mensaje": "Osiris iniciado correctamente"
+  },
+  {
+    "tiempo": "2025-09-19T04:57:01.675813",
+    "evento": "inicio",
+    "mensaje": "Osiris iniciado correctamente"
+  },
+  {
+    "tiempo": "2025-09-19T04:57:40.962495",
+    "evento": "inicio",
+    "mensaje": "Osiris iniciado correctamente"
+  },
+  {
+    "evento": "Mutación simbólica detectada",
+    "acción": "Registro por osiris_mutación.py",
+    "mensaje": "Osiris evoluciona con nuevos módulos o símbolos",
+    "fecha": "2025-09-19T04:59",
+    "mutaciones": [
+      "osiri_frases.py",
+      "main.py",
+      "osiris_gestos.py",
+      "memoria.py",
+      "osiris_aceptacion.py",
+      "osiris_gamer.py",
+      "osiris_activacion.py",
+      "osiris_latido_local.py",
+      "osiris_mutacion.py",
+      "frases_osiris.json",
+      "osiris_vision_local.py",
+      "osiris_vision.py",
+      "osiris_sello.py",
+      "osiris_mutacion_local.py",
+      "osiris_rastreo.py",
+      "osiris_sombra.py",
+      "osiris_core.py",
+      "osiris_ritual.py",
+      "osiris_venia_local.py",
+      "osiris_chat.py",
+      "ritual_test.py",
+      "osiris_guardian_local.py"
+    ]
+  }
 ]
