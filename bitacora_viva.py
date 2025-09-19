@@ -86,7 +86,6 @@ def registrar_evento(evento):
             memoria = json.load(cargar_memoria)
     except FileNotFoundError:
         memoria = []
-
     # Añadir nuevo evento
     memoria.append(evento)
 

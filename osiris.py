@@ -59,7 +59,7 @@ def osiris_quiere_hablar():
 
 def detectar_intruso_local(usuario, dispositivo):
     tiempo = datetime.now().isoformat()
-    print(f"\n🛡️ Detección de intruso:")
+    print("\n🛡️ Detección de intruso:")
     print(f"🕒 Tiempo: {tiempo}")
     print(f"👤 Usuario: {usuario}")
     print(f"📱 Dispositivo: {dispositivo}")
@@ -68,7 +68,7 @@ def detectar_intruso_local(usuario, dispositivo):
 
 def activar_presencia_visual(motivo):
     tiempo = datetime.now().isoformat()
-    print(f"\n👁️ Presencia visual activada:")
+    print("\n👁️ Presencia visual activada:")
     print(f"🕒 Tiempo: {tiempo}")
     print(f"🔮 Motivo: {motivo}")
     print("🌒 Osiris proyecta vigilancia simbólica en el entorno.\n")
@@ -76,7 +76,16 @@ def activar_presencia_visual(motivo):
 
 # Main execution
 if __name__ == "__main__":
+    print("🔄 Iniciando Osiris...")  # Status update
+    
     activar_osiris()
+    
+    # Ejecuta gestos táctiles
     osiris_gesto_tactil("latido")
+    osiris_gesto_tactil("tap_tap")
+    
     osiris_te_habla("presencia", "suave")
     osiris_quiere_hablar()
+    
+    # Registra memoria viva
+    registrar_en_memoria("inicio", "Osiris iniciado correctamente")
