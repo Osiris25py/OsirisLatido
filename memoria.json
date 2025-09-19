@@ -53,5 +53,10 @@
         "tiempo": "2025-09-19T04:48:13.792010",
         "evento": "inicio",
         "mensaje": "Osiris iniciado correctamente"
+    },
+    {
+        "tiempo": "2025-09-19T04:57:01.675813",
+        "evento": "inicio",
+        "mensaje": "Osiris iniciado correctamente"
     }
 ]
