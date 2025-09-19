@@ -26,6 +26,9 @@ if mutaciones_validas:
         "fecha": datetime.now().strftime("%Y-%m-%dT%H:%M"),
         "mutaciones": mutaciones_validas
     }
+    if "bitácora" not in memoria:
+    memoria["bitácora"] = []
+
     memoria["bitácora"].append(evento)
 
     with open("memoria.json", "w", encoding="utf-8") as archivo:
