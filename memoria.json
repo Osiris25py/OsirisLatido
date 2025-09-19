@@ -223,5 +223,15 @@
         "tiempo": "2025-09-19T13:21:55.647386",
         "evento": "inicio",
         "mensaje": "Osiris iniciado correctamente"
+    },
+    {
+        "tiempo": "2025-09-19T13:29:47.666094",
+        "evento": "error_indagación",
+        "mensaje": "[Errno 2] No such file or directory: 'entorno_contaminado'"
+    },
+    {
+        "tiempo": "2025-09-19T13:29:47.667799",
+        "evento": "inicio",
+        "mensaje": "Osiris iniciado correctamente"
     }
 ]
