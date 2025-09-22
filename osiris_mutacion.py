@@ -25,8 +25,7 @@ if mutaciones_validas:
         "mensaje": "Osiris evoluciona con nuevos módulos o símbolos",
         "fecha": datetime.now().strftime("%Y-%m-%dT%H:%M"),
         "mutaciones": mutaciones_validas
-    }
-    memoria.append(evento)
+    }memoria.append(evento)
 
     with open("memoria.json", "w", encoding="utf-8") as archivo:
         json.dump(memoria, archivo, indent=2, ensure_ascii=False)
